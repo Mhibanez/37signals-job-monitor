@@ -1,0 +1,16 @@
+{
+  "email": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "your-email@gmail.com",
+    "sender_password": "app-specific-password",
+    "recipient_email": "recipient@example.com"
+  },
+  "database": {
+    "path": "./jobs.db"
+  },
+  "notifications": {
+    "desktop_enabled": true,
+    "email_enabled": true
+  }
+}

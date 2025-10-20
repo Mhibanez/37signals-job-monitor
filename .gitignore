@@ -1,0 +1,11 @@
+# Ignore sensitive configuration
+config.json
+
+# Ignore log files
+logs/
+
+# Ignore database files
+*.db
+
+# Ignore Python cache
+__pycache__/
